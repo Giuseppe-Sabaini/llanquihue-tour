@@ -19,6 +19,9 @@ Aplica los prinipios de Encapsulamiento, ArrayList, FileWriter, PrintWriter.
 # 🧱 Estructura General del Proyecto
 
 ```text
+📁 resources
+├── tours.txt
+   
 📁 src/
 ├── data/         # Archivo con el GestorDatos
 ├── model/       # Archivo con la clase de dominio (Trabajador)
