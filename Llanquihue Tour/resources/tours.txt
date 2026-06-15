@@ -1,0 +1,5 @@
+Jerrie;Guia Turistico;24;Llanquihue;20000
+Pantera;Operador Local;41;Valparaiso;42000
+Mateo;Proveedor de Alojamiento;22;Arica;12000
+Valentina;Guia Turistica;30;Los Lagos;23000
+Dodi;Operador Local;33;Santiago;80000
